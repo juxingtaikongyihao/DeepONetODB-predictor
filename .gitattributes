@@ -1,2 +1,4 @@
+checkpoints/transformer/*.pth filter=lfs diff=lfs merge=lfs -text
+.odb_data/*.pkl filter=lfs diff=lfs merge=lfs -text
 checkpoints/transformer/best_model.pth filter=lfs diff=lfs merge=lfs -text
 .odb_data/samples.pkl filter=lfs diff=lfs merge=lfs -text
